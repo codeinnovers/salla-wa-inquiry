@@ -12,23 +12,23 @@
 
 ---
 
-## 2. 🌟 Key Benefits (أبرز فوائد التطبيق للعملاء والمتاجر)
+## 2. 💡 Simple Key Benefits for Store Owners (فوائد التطبيق لتاجر سلة بكلمات بسيطة)
 
-### 1️⃣ Instant Hands-Free Product Discovery (اكتشاف فوري للمنتجات بالصوت بدون كتابة)
-- **🇬🇧 English Description:** Eliminates mobile typing friction by allowing shoppers to tap a single microphone button and search your entire store catalog using natural voice commands in under 1 second.
-- **🇸🇦 Arabic Description:** يقضي على صعوبة الجوال، حيث يتيح للمتسوقين الضغط على زر الميكروفون والتحدث بعفوية للبحث عن المنتجات في أقل من ثانية واحدة، مما يمنع مغادرة العميل للمتجر.
-
----
-
-### 2️⃣ Multi-Dialect AI Speech & Keyword Extraction (ذكاء اصطناعي يفهم جميع اللهجات العربية)
-- **🇬🇧 English Description:** Powered by advanced AI language models that accurately comprehend all Arabic dialects (Gulf, Najdi, Hijazi, Egyptian, Levant, etc.) and English, converting informal spoken queries into precise product keywords even if the customer uses colloquial slang.
-- **🇸🇦 Arabic Description:** يعتمد على تقنيات ذكاء اصطناعي متطورة تفهم كافة اللهجات العربية (الخليجية، النجدية، الحجازية، المصرية، الشامية) والإنجليزية، وتستخرج الكلمات المفتاحية بدقة وتتجاوز الأخطاء الإملائية.
+### 1️⃣ Fast & Easy Voice Search for Mobile Shoppers (بحث صوتي سريع وسهل لعملاء الجوال)
+- **🇬🇧 English Description:** Customers don't need to type long product names on small phone screens anymore. They just tap the mic, speak what they want, and see products instantly.
+- **🇸🇦 Arabic Description:** المتسوقين ما يحتاجون يكتبون أسماء المنتجات الطويلة على شاشة الجوال الصغير. فقط يضغطون زر الميكروفون ويتكلمون، وتظهر لهم المنتجات فوراً بدون تعب.
 
 ---
 
-### 3️⃣ Zero-Code Setup & Native Storefront Integration (تركيب تلقائي بدون أكواد وتصميم مدمج)
-- **🇬🇧 English Description:** Instantly embeds an elegant, responsive microphone icon with animated wave feedback directly inside your Salla store's native search bar without requiring any manual code editing or technical skills.
-- **🇸🇦 Arabic Description:** يضيف أيقونة ميكروفون أنيقة ومستجيبة مع أنيميشن موجات صوتية جذابة داخل شريط بحث متجرك في سلة تلقائياً بمجرد التثبيت دون الحاجة لأي تعديل برمدي.
+### 2️⃣ Understands All Everyday Arabic Dialects (يفهم جميع اللهجات العربية والعامية بكل سهولة)
+- **🇬🇧 English Description:** Your customers can speak naturally in their own everyday dialect (Saudi, Gulf, Egyptian, etc.). The app automatically understands what they mean, even if they use slang words or make spelling mistakes.
+- **🇸🇦 Arabic Description:** العميل يقدر يتكلم بعفويته وبأي لهجة (سعودية، خليجية، مصري وغيرها). التطبيق يفهم قصده فوراً حتى لو استخدم كلمات عامية أو أخطأ في اسم المنتج.
+
+---
+
+### 3️⃣ Works Automatically with No Coding Required (يعمل تلقائياً بمجرد التثبيت وبدون مبرمج)
+- **🇬🇧 English Description:** Just install the app from Salla and a clean microphone button automatically appears inside your store's search bar. No coding or developer needed.
+- **🇸🇦 Arabic Description:** فقط ثبّت التطبيق من سلة، وسيظهر زر الميكروفون الأنيق تلقائياً داخل شريط البحث في متجرك، بدون الحاجة لأي مبرمج أو تعديل على الكود.
 
 ---
 

@@ -3,7 +3,7 @@
 use Illuminate\Support\Facades\Route;
 use Maize\MagicLogin\Facades\MagicLink;
 
-Route::view('/', 'social');
+Route::view('/', 'home')->name('home');
 
 
 

@@ -14,6 +14,12 @@ class ExampleTest extends TestCase
     {
         $response = $this->get('/');
 
-        $response->assertStatus(200);
+        $response->assertStatus(200)
+            ->assertSee('Limra Softwares')
+            ->assertSee('Salla Development')
+            ->assertSee('Zid Development')
+            ->assertSee('Bagisto Development')
+            ->assertSee('ShipHero Integration')
+            ->assertSee('DineFlow');
     }
 }
